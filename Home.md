@@ -8,11 +8,11 @@ You can connect to the WLAN Abraxas_TP. Use in the Browser 192.168.14.1 for conn
 
 Change in the configuration.h
 for NMEA0183 Stream-Sender
-//Configuration Client
+`//Configuration Client
 #define CL_SSID      "NoWa"		//Connect to AP NMEA0183 Sender
-#define CL_PASSWORD  "12345678"		//Passwort
+#define CL_PASSWORD  "12345678"		//Passwort`
 
-//Configuration NMEA0183
+`//Configuration NMEA0183
 #define SERVER_HOST_NAME "192.168.4.1"		//IP Adresse Sender
-#define TCP_PORT 6666				//Data-Port
+#define TCP_PORT 6666				//Data-Port`
 
