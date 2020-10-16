@@ -1,10 +1,12 @@
-Welcome to the Abraxas_TP wiki!
+Welcome to the Abraxas_TPW wiki!
+
+The Abraxas TPW (Temperatur / Pressure / Wind) measures and giv a Output to NMEA2000.
 
 Connect the Device to the N2k Bus with the M12 Plug.
 ESP boot, red LED is on.
 Befor connect flash, after client connect blink the blue LED. 
 
-You can connect to the WLAN Abraxas_TP. Use in the Browser 192.168.15.1 for connect Webpage.
+You can connect to the WLAN Abraxas_TPW. Use in the Browser 192.168.15.1 for connect Webpage.
 
 Change the configuration.h
 for NMEA0183 TCP-Stream-Sender
@@ -17,4 +19,3 @@ for NMEA0183 TCP-Stream-Sender
 
 #define SERVER_HOST_NAME "192.168.4.1"		//IP Adresse Sender
 #define TCP_PORT 6666				//Data-Port
-
